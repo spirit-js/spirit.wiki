@@ -1,4 +1,4 @@
-# spirit's design philosophy, and how it differs from Express
+## spirit's design philosophy, and how it differs from Express
 
 I want to say beforehand that any points I mention below about Express is not criticism. I have respect for the work and design put into Express especially so when it was first released years ago. In order to explain why spirit was created, I have to point out the difference and why change was needed.
 
