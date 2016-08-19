@@ -30,11 +30,17 @@ Examples should show how someone can accomplish a common task in spirit and have
 Eventually it would be nice to see the few examples in that repository evolve into a "cookbook" of recipes for people to refer to for common tasks.
 
 ### Bug fixes & additional features
+For bug fixes, and especially for wanting to see a feature in spirit, it is __always__ best to file an issue first (to avoid possible problems that may arise after the fact, for example submitting code for a bug fix when there wasn't really a bug).
+
+When reporting bugs, you should try to include a small reproducible example of the bug. If this is not possible, a clear explanation of how to reproduce the bug is ok too.
+
+After your issue has been confirmed, or approved, you can go ahead and work on a pull request. 
+
+Keep in mind the existing coding style (no semi-colons, avoid one-liners unless they are simple, under_score instead of camelCase).
 
 
 ### 3rd party libraries
+There are some features that won't make it into spirit or spirit-router as they are better suited as a 3rd party library / module. But they are equally as important as contributing directly to spirit, thus they get the same support. So feel free to open an issue or join the gitter room (mentioned at the top) for help. 
 
-
-
-
+The same is true for framework authors who want to use spirit as it's core. spirit was always meant to be flexible for users who wanted a light or micro framework, but also remain extendable so different features can be added and made into a full framework. So I would love to see what others can build on top of spirit.
 
