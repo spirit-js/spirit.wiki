@@ -1,0 +1,30 @@
+This page shows scheduled changes for the next upcoming minor release of spirit and next major release. Changes are not guaranteed they are only scheduled.
+
+The next major (v1.0.0) is considered to be far down the road, v1.0.0 is not meant to mark a stability milestone, but it's considered to mark the completion of _major_ changes / features that are planned but have yet to be started (listed below).
+
+## Upcoming Release (v0.2.0)
+- [x] API has underwent minor changes:
+  - `spirit.is_promise` is still there, but no longer covered under docs (considered internal api)
+  - _All_ API under `spirit.node.utils` is now considered internal, they are still documented however
+  - `spirit.node.is_Response` has moved to `spirit.node.utils.is_Response`
+
+The reason for the change is to slim down the public API to only the essentials. The functions affected were all utility functions (and simple in functionality) and mostly used internally, but was and still is provided as a convenience.
+
+- [ ] spirit now has a verbose internal logger / debugger (off by default).
+
+- [ ] spirit.node.adapter will now **internally** accept a nested array for it's middlewares argument. This change does not apply anywhere else and is exclusive to the node adapter and considered private functionality.
+
+- [ ] `spirit.node.middlewares` are moved out into it's own repository.
+
+- [ ] New module for bootstrapping common middleware, instead of pulling in 3, 4, 5 middleware all the time, just pull in one which sets it all up.
+
+
+## Beyond (v1.0.0)
+There is no timeline for v1.0.0 as a whole or any specific feature listed below. As the specific feature matures, they will be bumped into the next minor release of spirit. v1.0.0 marks that most or all features are completed.
+
+- [ ] Central place for all resources (website)
+- [ ] Full text guide and video guide
+- [ ] Developer, GUI debugger tool for (spirit on node.js)
+- [ ] spirit runs in the browser! Currently you can serve, server render code meant for the browser, but this release will mark spirit being able to run in the browser itself. Routes are isomorphic (via spirit-router) since they are just normal javascript functions and can be used in both browser / node.js, but with this release, spirit itself will also do the same.
+
+
