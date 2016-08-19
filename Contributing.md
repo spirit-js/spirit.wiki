@@ -6,7 +6,7 @@ Remember to do a quick [search](https://github.com/spirit-js/spirit/issues) to s
 
 If you are unsure where to create an issue, just create the issue in the main repository: https://github.com/spirit-js/spirit
 
-Otherwise, don't be afraid to ask or dive right in!
+Otherwise, don't be afraid to ask or dive right in! Even if you are contributing for the first time on any open source project, as long as you are determined, we will help you along the way.
 
 # Getting started
 
