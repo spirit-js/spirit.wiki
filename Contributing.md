@@ -4,6 +4,8 @@ If you have an issue in mind, but don't know how to get started or feel stuck, o
 
 Remember to do a quick [search](https://github.com/spirit-js/spirit/issues) to see if the issue is already created.
 
+If you are unsure where to create an issue, just create the issue in the main repository: https://github.com/spirit-js/spirit
+
 Otherwise, don't be afraid to ask or dive right in!
 
 # Getting started
