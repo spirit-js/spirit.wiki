@@ -10,6 +10,10 @@ Otherwise, don't be afraid to ask or dive right in! Even if you are contributing
 
 # Getting started
 
+If you don't have an issue in mind, you can find existing issues [marked with help wanted](https://github.com/spirit-js/spirit/issues?q=is%3Aopen+is%3Aissue+label%3A%22help+wanted%22).
+
+As well as seeing what features may need to be completed on the [project roadmap](https://github.com/spirit-js/spirit/wiki/Roadmap), but the ones listed on the roadmap are not small tasks.
+
 ### Docs & guides
 The easiest way to contribute is by helping out with docs and guides. Typos and grammar corrections are the most obvious cases. 
 
