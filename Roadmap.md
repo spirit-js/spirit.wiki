@@ -29,9 +29,9 @@ Other official spirit libraries are updated to support this release (they are sc
 ## Beyond (v1.0.0)
 There is no timeline for v1.0.0 as a whole or any specific feature listed below. As the specific feature matures, they will be bumped into the next minor release of spirit. v1.0.0 marks that most or all features are completed.
 
-- [ ] (node) adapter has http2 support
-- [ ] (node) ETag generating middleware for http
-- [ ] (node) have helpers in place for dealing with partial requests / responses
+- [ ] [node] adapter has http2 support
+- [ ] [node] ETag generating middleware for http
+- [ ] [node] have helpers in place for dealing with partial requests / responses
 - [ ] Central place for all resources (website)
 - [ ] Full text guide and video guide
 - [ ] Developer, GUI debugger tool for (spirit on node.js)
