@@ -10,15 +10,17 @@ The next major (v1.0.0) is considered to be far down the road, v1.0.0 is not mea
 
 The reason for the change is to slim down the public API to only the essentials. The functions affected were all utility functions (and simple in functionality) and mostly used internally, but was and still is provided as a convenience.
 
-- [x] spirit.node.adapter initialized middlewares on every request, this wasn't intended, it's been changed
+- [x] `**` spirit.node.adapter initialized middlewares on every request, this wasn't intended, it's been changed.
 
-- [x] spirit.compose didn't pass arguments (other than the first) along to the next middleware, this wasn't intended, it's been changed.
+- [x] `**` spirit.compose didn't pass arguments (other than the first) along to the next middleware, this wasn't intended, it's been changed.
 
 - [ ] `spirit.node.middlewares` are moved out into it's own repository.
 
 - [ ] New module for bootstrapping common middleware, instead of pulling in 3, 4, 5 middleware all the time, just pull in one which sets it all up.
 
 - [ ] spirit now has a verbose internal logger / debugger (off by default).
+
+`**` These changes are not considered a bug as all previous versions supported this, so no patch for v0.1.x. Instead it's considered a breaking change and added to v0.2.0.
 
 Other official spirit libraries are updated to support this release (they are scheduled to be released after this spirit release):
 - spirit-router -> v0.2.x
