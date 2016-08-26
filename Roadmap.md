@@ -14,11 +14,9 @@ The reason for the change is to slim down the public API to only the essentials.
 
 - [x] `**` spirit.compose didn't pass arguments (other than the first) along to the next middleware, this wasn't intended, it's been changed.
 
-- [ ] `spirit.node.middlewares` are moved out into it's own repository.
+- [x] `spirit.node.middlewares` are moved out into it's own repository.
 
 - [ ] New module for bootstrapping common middleware, instead of pulling in 3, 4, 5 middleware all the time, just pull in one which sets it all up.
-
-- [ ] spirit now has a verbose internal logger / debugger (off by default).
 
 `**` These changes are not considered a bug as all previous versions supported this, so no patch for v0.1.x. Instead it's considered a breaking change and added to v0.2.0.
 
@@ -29,6 +27,7 @@ Other official spirit libraries are updated to support this release (they are sc
 ## Beyond (v1.0.0)
 There is no timeline for v1.0.0 as a whole or any specific feature listed below. As the specific feature matures, they will be bumped into the next minor release of spirit. v1.0.0 marks that most or all features are completed.
 
+- [ ] spirit now has a verbose internal logger / debugger (off by default).
 - [ ] [node] adapter has http2 support
 - [ ] [node] ETag generating middleware for http
 - [ ] [node] have helpers in place for dealing with partial requests / responses
