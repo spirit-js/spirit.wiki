@@ -11,11 +11,10 @@ There is no timeline for v1.0.0 as a whole or any specific feature listed below.
 - [ ] spirit-router 'define' is context aware, that is, the url path matching done by define can support string keyword patterns:
 ```js
 const route = require("spirit-router")
-route.define("/albums/:album_id", [
-  route.get("/", ["album_id"], get_album)
-  route.post("/", ["album_id"], create_album)
-  route.delete("/", ["album_id"], delete_album)
-  // etc...
+route.define("/albums/:id", [
+  route.get("/", ["id"], get_album),
+  route.post("/", ["id"], create_album),
+  route.delete("/", ["id"], delete_album)
 ])
 ```
 - [ ] spirit now has a verbose internal logger / debugger (off by default).
