@@ -5,9 +5,19 @@ The next major (v1.0.0) is considered to be far down the road, v1.0.0 is not mea
 ## Upcoming Release (v0.3.0)
 v0.2.0 just released! nothing scheduled for v0.3.0 yet.
 
-## Beyond (v1.0.0)
+## Beyond (Future changes)
 There is no timeline for v1.0.0 as a whole or any specific feature listed below. As the specific feature matures, they will be bumped into the next minor release of spirit. v1.0.0 marks that most or all features are completed.
 
+- [ ] spirit-router 'define' is context aware, that is, the url path matching done by define can support string keyword patterns:
+```js
+const route = require("spirit-router")
+route.define("/albums/:album_id", [
+  route.get("/", ["album_id"], get_album)
+  route.post("/", ["album_id"], create_album)
+  route.delete("/", ["album_id"], delete_album)
+  // etc...
+])
+```
 - [ ] spirit now has a verbose internal logger / debugger (off by default).
 - [ ] [node] adapter has http2 support
 - [ ] [node] ETag generating middleware for http
