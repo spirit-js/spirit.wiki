@@ -1,6 +1,6 @@
 This page shows scheduled changes for the next upcoming minor release of spirit and next major release. Changes are not guaranteed they are only scheduled.
 
-## Upcoming Release (v0.4.0)
+## Upcoming Release (v0.5.0)
 - [ ] spirit-router 'define' is context aware, that is, the url path matching done by define can support string keyword patterns:
 ```js
 const route = require("spirit-router")
