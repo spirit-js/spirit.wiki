@@ -1,21 +1,11 @@
 This page shows scheduled changes for the next upcoming minor release of spirit and next major release. Changes are not guaranteed they are only scheduled.
 
 ## Upcoming Release (v0.5.0)
-- [ ] spirit-router 'define' is context aware, that is, the url path matching done by define can support string keyword patterns:
-```js
-const route = require("spirit-router")
-route.define("/albums/:id", [
-  route.get("/", ["id"], get_album),
-  route.post("/", ["id"], create_album),
-  route.delete("/", ["id"], delete_album)
-])
-```
 - [ ] [node] ETag generating middleware for http
 - [ ] [node] have helpers in place for dealing with partial requests / responses
 
 ## Beyond (Future changes)
 There is no timeline for these changes as a whole or specific feature listed below. As the specific feature matures, they will be bumped into the next minor release of spirit. v1.0.0 marks that most or all features are completed.
-
 
 - [ ] spirit now has a verbose internal logger / debugger (off by default).
 - [ ] [node] adapter has http2 support
